@@ -1,0 +1,8 @@
+aiohttp
+openai
+pyte
+pywinpty
+python-dotenv
+rich
+textual
+pytest

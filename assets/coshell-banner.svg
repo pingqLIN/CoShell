@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">CoShell banner</title>
+  <desc id="desc">Terminal sidecar banner for CoShell</desc>
+  <rect width="1280" height="360" fill="#0f172a"/>
+  <rect x="64" y="56" width="1152" height="248" rx="18" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="98" cy="88" r="8" fill="#ef4444"/>
+  <circle cx="126" cy="88" r="8" fill="#f59e0b"/>
+  <circle cx="154" cy="88" r="8" fill="#22c55e"/>
+  <text x="96" y="154" fill="#e5e7eb" font-family="Cascadia Code, Consolas, monospace" font-size="32">$ pwsh</text>
+  <text x="96" y="204" fill="#38bdf8" font-family="Cascadia Code, Consolas, monospace" font-size="32">?? "explain this error"</text>
+  <text x="96" y="254" fill="#a7f3d0" font-family="Cascadia Code, Consolas, monospace" font-size="26">context -> local sidecar -> assistant response</text>
+  <text x="760" y="152" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700">CoShell</text>
+  <text x="764" y="205" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="28">The smart context sidecar</text>
+  <text x="764" y="244" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="28">for your terminal</text>
+</svg>

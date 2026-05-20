@@ -1,0 +1,30 @@
+{
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "profiles": [
+    {
+      "name": "Co-Shell 🤖",
+      "commandline": "pwsh -NoExit -Command \"$env:COSHELL_MODE='split'; Import-Module '%COSHELL_PATH%\\src\\powershell\\CoShell.psm1' -Force; Start-CoShell\"",
+      "startingDirectory": "%USERPROFILE%",
+      "icon": "🤖",
+      "colorScheme": "One Half Dark",
+      "font": {
+        "face": "Cascadia Code",
+        "size": 11
+      },
+      "cursorShape": "filledBox",
+      "tabTitle": "Co-Shell"
+    }
+  ],
+  "actions": [
+    {
+      "command": {
+        "action": "splitPane",
+        "split": "right",
+        "size": 0.4,
+        "commandline": "pwsh -NoExit -Command \"python '%COSHELL_PATH%\\src\\sidecar\\server.py'\""
+      },
+      "keys": "ctrl+shift+s",
+      "name": "Open Co-Shell Sidecar"
+    }
+  ]
+}

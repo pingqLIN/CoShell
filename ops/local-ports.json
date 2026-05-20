@@ -1,0 +1,18 @@
+{
+  "project": "CoShell",
+  "basePort": 31870,
+  "ports": {
+    "ui": 31870,
+    "sidecar": 31871,
+    "realtime": 31872,
+    "admin": 31873,
+    "worker": 31874,
+    "console": 31875,
+    "agentBridge": 31876,
+    "testHarness": 31877,
+    "docs": 31878,
+    "reserved": 31879
+  },
+  "owner": "local",
+  "updatedAt": "2026-05-20"
+}
